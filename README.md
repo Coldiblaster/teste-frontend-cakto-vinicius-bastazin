@@ -7,6 +7,7 @@
   - [📌 Introdução](#-introdução)
   - [💡 Decisões Técnicas](#-decisões-técnicas)
   - [🛠️ Funcionalidades](#️-funcionalidades)
+  - [🌍 Deploy online](#-deploy-online)
   - [⚠️ Pré-requisitos](#️-pré-requisitos)
     - [▶️ Como rodar](#️-como-rodar)
     - [📦 Análise de bundle](#-análise-de-bundle)
@@ -46,6 +47,13 @@ Código pronto para manutenção, extensão e altamente acessível.
 
 ---
 
+## 🌍 Deploy online
+
+Acesse a versão publicada e pronta pra testar:
+[https://teste-frontend-cakto-vinicius-bastazin.vercel.app](https://teste-frontend-cakto-bastazin.vercel.app/checkout)
+
+---
+
 ## ⚠️ Pré-requisitos
 
 - [Git](https://git-scm.com)
@@ -66,12 +74,16 @@ $ pnpm dev
 $ http://localhost:3000/
 ```
 
+---
+
 ### 📦 Análise de bundle
 
 ```bash
 # Após seguir os passos anteriores pra rodar o projeto rode o seguinte comado:
 $ pnpm run analyze
 ```
+
+---
 
 ## 🚀 Resposta Bônus: Como aumentar a conversão do checkout?
 
@@ -105,6 +117,8 @@ Se eu tivesse mais tempo para evoluir este checkout e aumentar a conversão, inv
    Analytics de abandono, mapas de calor e pesquisas rápidas para identificar gargalos e ajustar o fluxo em ciclos curtos.
 
 Essas melhorias aumentam confiança, reduzem atrito e aceleram o fluxo de compra — tudo voltado pra conversão de verdade!
+
+---
 
 ## :open_file_folder: Languages and dependencies
 
